@@ -8,10 +8,10 @@ print(b)
 print(c)
 print(f"name:{name} and age:{age}")
 
-length=float(input("enter length"))
-width=float(input("enter width"))
-area=length*width
-print(int(area))
+# length=float(input("enter length"))
+# width=float(input("enter width"))
+# area=length*width
+# print(int(area))
 
 """
 Rules for defining variable 
@@ -62,4 +62,51 @@ Rules for defining variable
        class UserDb() ->here it has used PascalCase
          
 """
+
+
+"""
+---Datatypes---
+In python there are different Datatypes 
+1.Integer
+2.Float
+3.Complex
+"""
+
+"""
+INTEGER: Means a whole number without any decimal or fraction
+        It will we either (+,- or 0)
+        it does not have a fixed size limit in python 
+
+        num1=200
+        print(type(num1))
+"""
+
+"""
+FLOAT:Means Decimal values it can also be positive or negative
+     scientific numbers(e) is also considered as float 
+     ex: 2e2 here e2 means e^2 and here e=10 so it will be  10^2
+        =2*10^2
+        =200.0
+    num=2e2
+    print(type(num))
+"""
+
+
+"""
+COMPLEX: Its a data where it will be combination of real and imaginary numbers
+       any number containing (j) is conisdered as imaginary ex: 5j , 6j, 9j ...
+       it also dosent have an fixed size
+
+       num1=7+5j
+       num2=4+4j
+       print(num1+num2)
+"""
+
+
+"""
+STRING:The values which are stores in single '' or double quotes"" are known as string
+       strings are arrays because we can perform indexing on them
+       strings are immutable in nature 
+"""
+
 
