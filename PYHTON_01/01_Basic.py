@@ -109,4 +109,18 @@ STRING:The values which are stores in single '' or double quotes"" are known as 
        strings are immutable in nature 
 """
 
+# slicing
+""" its a way of getting substring from the string [start:end:step]
+st="virat kohli"
+print(st[0:])   # it means we will get the char from 0 till the last index value
+print(st[:])    # it will give us the complete value from the string
+print(st[::-1]) # it will reverse the string
+print(st[:50])  # it will start from 0 till the last index value 
+print(st[0:11:2]) #here we have also mentioned the step value that means it will consider the 2 character after every value
+"""
+
+
+
+
+
 
