@@ -119,6 +119,24 @@ print(st[:50])  # it will start from 0 till the last index value
 print(st[0:11:2]) #here we have also mentioned the step value that means it will consider the 2 character after every value
 """
 
+# String Modification
+"""
+1.Lower():it will make the string in lower case
+2.Upper():it will make the string in upper case
+3.Capitalize():it will make the first char in string as capital
+4.strip():it will remove spaces between the characters
+5.split():split the string and return the list as a outptut 
+6.join():it will add the element to all the char in the string 
+7.replace():it will replace the old value with new value w  
+"""
+
+st="john"
+print(st.lower())
+print(st.upper())
+print(st.capitalize())
+print(st.strip())
+print("_".join(st))
+
 
 
 
