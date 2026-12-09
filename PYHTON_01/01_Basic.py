@@ -166,11 +166,18 @@ print(bool(-1))
 
 #operators
 """
-1.arithmetic
-2.assignment
-3.comparison
-4.logical
-5.identity
-6.membership
-7.bitwise
+1.arithmetic +,-,*,**,/,%,//
+2.assignment =,+=,*=,-=,/=,//=,%=
+3.comparison ==,!=, >,<,>=,<=
+4.logical and,or,not
+5.identity is,isnot
+6.membership in , notin
+7.bitwise &(and),|(or),^(xor),~(not),>>left shit,<< right shift
 """
+
+# 1 2 4 8 16
+# 00100
+# 01000
+print(4>>2)
+
+
