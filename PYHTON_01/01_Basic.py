@@ -125,7 +125,7 @@ print(st[0:11:2]) #here we have also mentioned the step value that means it will
 2.Upper():it will make the string in upper case
 3.Capitalize():it will make the first char in string as capital
 4.strip():it will remove spaces between the characters
-5.split():split the string and return the list as a outptut 
+5.split(seperator,maxsplit):split the string and return the list as a outptut 
 6.join():it will add the element to all the char in the string 
 7.replace():it will replace the old value with new value w  
 """
@@ -136,9 +136,41 @@ print(st.upper())
 print(st.capitalize())
 print(st.strip())
 print("_".join(st))
+print("The Specific Ocean Sea".split()) #it by default takes space as a seperator value
+print("The Specific Ocean Sea".split(" ",2)) # here i have given the maxsplit=2 so it will split the string into two parts no matter how many times the space are there in the string
+
+#FORMAT
+"""Its a way of fromating or presenting the string where we can inject variable into the string 
+   {} we use curly bracket as a placeholder to inject the value along with format function
+"""
+
+txt="Hi i am {} and i have completed my Graduation from {} with {} CGPA"
+name="John"
+clg="orchids"
+cgp=9.0
+print(txt.format(name,clg,cgp))
+
+# True values in Python
+"""
+1.any string values are true except empty string
+2.empty list[],tuple(),dict(),set() are considered and false value
+3.any positive or negative number are true except zero
+"""
+
+print(bool("")) #empty string
+print(bool("abc")) #string with value
+print(bool([])) # empty list
+print(bool([0])) # list with value
+print(bool(-1))
 
 
-
-
-
-
+#operators
+"""
+1.arithmetic
+2.assignment
+3.comparison
+4.logical
+5.identity
+6.membership
+7.bitwise
+"""
