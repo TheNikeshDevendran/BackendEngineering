@@ -31,7 +31,7 @@ elif 5<2:
 else:
     print("none")
 
-while True:
+"""while True:
     marks=int(input("Enter the marks"))
     if marks>=0 and marks<=34:
         print("fail")
@@ -44,5 +44,29 @@ while True:
     elif marks>70 and marks<=80:
         print("PasandA grade")
     elif marks>80 and marks<=90:
-        print("Pass O+ grade")
+        print("Pass O+ grade")"""
+
+# Looping
+"""
+1.For Loop is basically used to iterate the values
+2.While Loop will executes it block of code until the condition is true
+"""
+
+Students=["John","Mike",'Sara',"Sam"]
+for std in Students:
+    print(std)
+
+#range 
+"""
+It a built in funciton which is used to generate a numeric value using star ,end and step value
+range(3) range default start value is from 0 and if we have given 3 here that will 3 will be its terminating point it will not include it it will only print 0,1,2  
+"""
+
+for i in range(0,121,12):
+    print(i)
+
+
+num 
+while num<=21:
+    print() 
 
