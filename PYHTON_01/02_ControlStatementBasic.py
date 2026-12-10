@@ -66,7 +66,7 @@ for i in range(0,121,12):
     print(i)
 
 
-num 
+num=0
 while num<=21:
     print() 
 
